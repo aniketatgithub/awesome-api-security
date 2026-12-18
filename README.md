@@ -297,6 +297,7 @@ Name | Author | Description |
 | [fuzz-lightyear](https://github.com/Yelp/fuzz-lightyear) | A pytest-inspired, DAST framework, capable of identifying vulnerabilities in a distributed, micro-service ecosystem through chaos engineering testing and stateful, Swagger fuzzing. |
 | [fuzzapi](https://github.com/Fuzzapi/fuzzapi) | Fuzzapi is a tool used for REST API pentesting anTnT-Fuzzerd uses API_Fuzzer gem. |
 | [ffuf](https://github.com/ffuf/ffuf) | Fast web fuzzer written in Go. | 
+| [IDORacle](https://github.com/aniketatgithub/idoracle) | Stateful BOLA/IDOR testing for your own API: plants a canary as one user, replays create/read/export sequences as another, confirms only if the canary leaks, and shrinks findings to minimal curl repros for CI. |
 | [gotestwaf](https://github.com/wallarm/gotestwaf) | An open-source project in Golang to test different web application firewalls (WAF) for detection logic and bypasses |
 | [kiterunner](https://github.com/assetnote/kiterunner) | Contextual Content Discovery Tool. |
 | [Metlo](https://github.com/metlo-labs/metlo) | Open-source API security tool to discover, inventory, test, and protect your APIs. |
